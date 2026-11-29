@@ -1822,3 +1822,29 @@ https://cdnlive.presstv.ir/cdnlive/smil:cdnlive.smil/playlist.m3u8
 https://live4.presstv.ir/live/smil:presstvfr.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="IranPress" tvg-logo="https://i.imgur.com/Qrubr3v.png" tvg-id="IranPress.ir" tvg-chno="16" tvg-country="IR" group-title="Iran",IranPress Ⓢ
 https://live1.presstv.ir/live/iranpress/index.m3u8
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13765.png?ver=98748" group-title=" RELAX 4K ☼",RX: RELAX MOROCCO 4K
+http://iraqstream.shop:80/play/live.php?mac=00:1A:79:63:B7:D8&stream=792136&extension=ts&play_token=BwnNUV8YAY&sn2=
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13765.png?ver=98748" group-title=" RELAX 4K ☼",RX: RELAX ALGERIA 4K
+http://iraqstream.shop:80/play/live.php?mac=00:1A:79:63:B7:D8&stream=1008544&extension=ts&play_token=y6mh5B4dlB&sn2=
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13765.png?ver=98748" group-title=" RELAX 4K ☼",RX: RELAX ICELAND 4K
+http://iraqstream.shop:80/play/live.php?mac=00:1A:79:63:B7:D8&stream=792135&extension=ts&play_token=UEnUM9opI3&sn2=
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13765.png?ver=98748" group-title=" RELAX 4K ☼",RX: RELAX NORWAY 4K
+http://iraqstream.shop:80/play/live.php?mac=00:1A:79:63:B7:D8&stream=792134&extension=ts&play_token=BFUVxsToHf&sn2=
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13765.png?ver=98748" group-title=" RELAX 4K ☼",RX: RELAX AUSTRALIA 4K
+http://iraqstream.shop:80/play/live.php?mac=00:1A:79:63:B7:D8&stream=792133&extension=ts&play_token=zUmX20rdfE&sn2=
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13765.png?ver=98748" group-title=" RELAX 4K ☼",RX: RELAX ITALY 4K
+http://iraqstream.shop:80/play/live.php?mac=00:1A:79:63:B7:D8&stream=792132&extension=ts&play_token=tsqqNi6roz&sn2=
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13765.png?ver=98748" group-title=" RELAX 4K ☼",RX: RELAX SWITZERLAND 4K
+http://iraqstream.shop:80/play/live.php?mac=00:1A:79:63:B7:D8&stream=792131&extension=ts&play_token=8z2AHviSvp&sn2=
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13765.png?ver=98748" group-title=" RELAX 4K ☼",RX: RELAX TURKEY 4K
+http://iraqstream.shop:80/play/live.php?mac=00:1A:79:63:B7:D8&stream=792130&extension=ts&play_token=ElimDt67HL&sn2=
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13765.png?ver=98748" group-title=" RELAX 4K ☼",RX: RELAX VIETNAM 4K
+http://iraqstream.shop:80/play/live.php?mac=00:1A:79:63:B7:D8&stream=792129&extension=ts&play_token=OeXyafXWSZ&sn2=
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13765.png?ver=98748" group-title=" RELAX 4K ☼",RX: RELAX FOREST AMERICAN 4K
+http://iraqstream.shop:80/play/live.php?mac=00:1A:79:63:B7:D8&stream=792128&extension=ts&play_token=ALXSKgIJKX&sn2=
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13765.png?ver=98748" group-title=" RELAX 4K ☼",RX: RELAX EUROPE TOWNS 4K
+http://iraqstream.shop:80/play/live.php?mac=00:1A:79:63:B7:D8&stream=792127&extension=ts&play_token=p2QoRHFObR&sn2=
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13765.png?ver=98748" group-title=" RELAX 4K ☼",RX: RELAX INSPIRATIONAL MOTIVATIONAL 4K
+http://iraqstream.shop:80/play/live.php?mac=00:1A:79:63:B7:D8&stream=792126&extension=ts&play_token=RVOXjQZkbW&sn2=
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13765.png?ver=98748" group-title=" RELAX 4K ☼",RX: RELAX MORNING RELAXING 4K
+http://iraqstream.shop:80/play/live.php?mac=00:1A:79:63:B7:D8&stream=792125&extension=ts&play_token=NJtZ2JzTYU&sn2=
