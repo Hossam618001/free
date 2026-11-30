@@ -142,6 +142,8 @@ https://sawtelghad.org:8222/;
 https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/radio/radio_makan/live.livx/playlist.m3u8?renditions
 #EXTINF:-1 tvg-logo="https://iili.io/oFH4geV.png" group-title="PAL.Radio",راديو فلسطيني
 https://palradio.radioca.st/;
+#EXTINF:-1 tvg-logo="https://i.ibb.co/YpGR6c6/tareq.png" group-title="PAL.Radio",راديو طريق المحبه
+https://stream.tagpro.ae/listen/tareeq_al_mahaba/tareeqalmahaba
 #EXTINF:-1 tvg-logo="https://amen24.ps/sites/default/files/amen-logo2_0.png" group-title="PAL.Radio",امن24-amen24
 https://rstream.hadara.ps/proxy/amen24/stream
 #EXTINF:-1 tvg-logo="https://i.ibb.co/xtzQMVdV/fjr1.png" group-title="PAL.Radio",فجرfm-fjr
