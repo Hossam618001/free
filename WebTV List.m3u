@@ -442,6 +442,32 @@ http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:44:51:04&stream=242236&ext
 http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:44:51:04&stream=242235&extension=ts&play_token=N9e2dzJEIL
 #EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/ALBANIA/BEIN SPORTS/BEIN SPORTS 9.png" group-title="BEIN SPORTS",BEIN SPORTS 9
 http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:44:51:04&stream=242234&extension=ts&play_token=3J4H4ciDr6
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13640.png?22121" group-title="MBC 24/7",AR: MBC PREMIUM 4K
+http://pro.abct.shop:80/play/live.php?mac=00:1A:79:E6:75:DA&stream=495328&extension=ts&play_token=tw14oelVvv&sn2=
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13641.png?53752" group-title="MBC 24/7",AR: MBC PREMIUM 2 4K
+http://pro.abct.shop:80/play/live.php?mac=00:1A:79:E6:75:DA&stream=495327&extension=ts&play_token=TjbYSUE2cF&sn2=
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13640.png?89759" group-title="MBC 24/7",AR: MBC PREMIUIM 4K
+http://pro.abct.shop:80/play/live.php?mac=00:1A:79:E6:75:DA&stream=495326&extension=ts&play_token=kBUJZyyu0M&sn2=
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13642.png?32487" group-title="MBC 24/7",AR: MBC ONE 4K
+http://pro.abct.shop:80/play/live.php?mac=00:1A:79:E6:75:DA&stream=495325&extension=ts&play_token=n9jwdyq9u4&sn2=
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13659.jpg?53984" group-title="MBC 24/7",AR: MBC TOW 4K
+http://pro.abct.shop:80/play/live.php?mac=00:1A:79:E6:75:DA&stream=495324&extension=ts&play_token=cmA3JiUmEl&sn2=
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13657.png?66029" group-title="MBC 24/7",AR: MBC SEVEN 4K
+http://pro.abct.shop:80/play/live.php?mac=00:1A:79:E6:75:DA&stream=495323&extension=ts&play_token=bg8UhzQh3s&sn2=
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13659.jpg?53984" group-title="MBC 24/7",AR: MBC EIGHT 4K
+http://pro.abct.shop:80/play/live.php?mac=00:1A:79:E6:75:DA&stream=495322&extension=ts&play_token=fPcWxVieb4&sn2=
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13644.png?40653" group-title="MBC 24/7",AR: MBC NINE 4K
+http://pro.abct.shop:80/play/live.php?mac=00:1A:79:E6:75:DA&stream=495321&extension=ts&play_token=nn90UvXKkV&sn2=
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13658.png?7902" group-title="MBC 24/7",AR: MBC TEN 4K
+http://pro.abct.shop:80/play/live.php?mac=00:1A:79:E6:75:DA&stream=495320&extension=ts&play_token=UeOLLDajjT&sn2=
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13645.png?33566" group-title="MBC 24/7",AR: MBC MOVIES 4K
+http://pro.abct.shop:80/play/live.php?mac=00:1A:79:E6:75:DA&stream=495319&extension=ts&play_token=XHo4br5nTz&sn2=
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13646.png?36476" group-title="MBC 24/7",AR: MBC ELIFE 4K
+http://pro.abct.shop:80/play/live.php?mac=00:1A:79:E6:75:DA&stream=495318&extension=ts&play_token=5xR63YjBW9&sn2=
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13647.png?56605" group-title="MBC 24/7",AR: MBC POWER 4K
+http://pro.abct.shop:80/play/live.php?mac=00:1A:79:E6:75:DA&stream=495317&extension=ts&play_token=7lNbTDS149&sn2=
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13648.png?2943" group-title="MBC 24/7",AR: MPC POWER + 4k
+http://pro.abct.shop:80/play/live.php?mac=00:1A:79:E6:75:DA&stream=495316&extension=ts&play_token=VJtlkUa7W3&sn2=
 #EXTINF:-1 tvg-logo="https://i.imgur.com/QtlnZbq.png" group-title="ARABIC FULL SD",Bab Al Hara
 https://shd-amg-fast.edgenextcdn.net/tx010/playlist.m3u8
 #EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/arabic/924858.png" group-title="ARABIC FULL SD",AR - ZEE ALWAN LQ
