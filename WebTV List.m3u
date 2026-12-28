@@ -106,7 +106,7 @@ http://vstream3.hadara.ps:8081/MawwalHD_web/web/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/3fLydYv/SHAL.png" group-title="PAL.HOSSAM",shbab/الشباب
 https://streaming.zaytonatube.com:8081/ShababFM/shabab/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/jPpYGqJW/wram.png" group-title="PAL.HOSSAM",وين علي رام الله
-https://htvint.mada.ps/RamallahMunicipality/tracks-v1a1/mono.m3u8
+https://htvmada.mada.ps:4443/RamallahMunicipality/index.m3u8
 #EXTINF:-1 tvg-logo="https://iili.io/oK92mOb.png" group-title="PAL.HOSSAM",آسيا
 https://flu.systemnet.tv/asia/index.m3u8
 #EXTINF:-1 tvg-logo="https://iili.io/oK92b5u.png" group-title="PAL.HOSSAM",سوا
